@@ -1,0 +1,1077 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ethan Sun · Autonomous Non-Coding Office Multi-Agent OS</title>
+  <meta name="description" content="Coding agents are solved. I solved everyday non-coding office automation: 1,000+ archives, formula-heavy Excel/cloud sheets, executive PPTs, emails, and offline confidential meetings with deterministic hard gates." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Coding Agents Are Solved. I Solved Everyday Non-Coding Office Automation." />
+  <meta property="og:description" content="45-day production multi-agent OS across DeepSeek, OpenAI Codex, and Google Antigravity — 6 native Win32/office systems with deterministic hard gates and near-zero manual rework." />
+  <meta property="og:url" content="https://eeethan6889-star.github.io/non-coding-ai-os/" />
+  <meta property="og:image" content="https://eeethan6889-star.github.io/non-coding-ai-os/assets/01-enterprise-archive-assistant.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://eeethan6889-star.github.io/non-coding-ai-os/assets/01-enterprise-archive-assistant.webp" />
+  <meta name="twitter:title" content="Coding Agents Are Solved. I Solved Everyday Non-Coding Office Automation." />
+  <meta name="twitter:description" content="45-day production multi-agent OS automating archives, formula Excel, PPTs, emails, and offline confidential meetings." />
+  <style>
+    /* ==========================================================================
+       Clean International Engineering Monograph (Pure White · Zero AI Slop)
+       ========================================================================== */
+    :root {
+      --bg: #FFFFFF;
+      --bg-subtle: #F8FAFC;
+      --ink: #0F172A;
+      --ink-2: #334155;
+      --ink-3: #64748B;
+      --border: #E2E8F0;
+      --border-strong: #CBD5E1;
+      --blue: #2563EB;
+      --blue-soft: #EFF6FF;
+      --ok: #059669;
+      --ok-soft: #ECFDF5;
+      --bad: #DC2626;
+      --bad-soft: #FEF2F2;
+      --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI Variable Text", "Segoe UI", "PingFang SC", "Microsoft YaHei UI", sans-serif;
+      --mono: "SF Mono", "JetBrains Mono", "Cascadia Mono", Consolas, monospace;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font);
+      font-size: 14.5px;
+      line-height: 1.62;
+      color: var(--ink);
+      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+    .mono { font-family: var(--mono); }
+    .num { font-variant-numeric: tabular-nums; }
+
+    /* Top Nav */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 14.5px;
+      letter-spacing: -0.015em;
+      text-decoration: none;
+      color: var(--ink);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .nav-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 5px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--ink-3);
+      white-space: nowrap;
+    }
+    .nav-links a {
+      color: inherit;
+      text-decoration: none;
+      font-weight: 500;
+      white-space: nowrap;
+      transition: color 120ms ease;
+    }
+    .nav-links a:hover { color: var(--ink); }
+
+    .lang-toggle {
+      display: inline-flex;
+      padding: 2px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-3);
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .lang-toggle button.active {
+      background: var(--ink);
+      color: #fff;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 58px 0 44px;
+      border-bottom: 1px solid var(--border);
+    }
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 620;
+      color: var(--blue);
+      background: var(--blue-soft);
+      padding: 4px 12px;
+      border-radius: 99px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 3.9vw, 44px);
+      font-weight: 760;
+      letter-spacing: -0.03em;
+      line-height: 1.16;
+      max-width: 920px;
+      margin-bottom: 18px;
+    }
+    .hero-lead {
+      font-size: 16px;
+      line-height: 1.68;
+      color: var(--ink-2);
+      max-width: 820px;
+      margin-bottom: 28px;
+    }
+
+    .proof-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    .proof-cell {
+      padding: 15px 18px;
+      border-right: 1px solid var(--border);
+    }
+    .proof-cell:last-child { border-right: 0; }
+    .proof-val {
+      font-size: 22px;
+      font-weight: 740;
+      letter-spacing: -0.025em;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+    .proof-lbl {
+      font-size: 12.2px;
+      color: var(--ink-3);
+      margin-top: 4px;
+    }
+
+    /* Sections */
+    section.block {
+      padding: 52px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    section.block:last-of-type { border-bottom: 0; }
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+    .sec-tag {
+      font-family: var(--mono);
+      font-size: 11.5px;
+      font-weight: 650;
+      color: var(--blue);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 5px;
+    }
+    .sec-head h2 {
+      font-size: 23px;
+      font-weight: 720;
+      letter-spacing: -0.005em;
+      line-height: 1.28;
+    }
+    .sec-head p {
+      font-size: 13.8px;
+      color: var(--ink-3);
+      max-width: 520px;
+    }
+
+    /* Core Breakthrough Table: Industry Pain vs My Solved Automation */
+    .pain-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 13.3px;
+    }
+    .pain-table th {
+      text-align: left;
+      background: var(--bg-subtle);
+      color: var(--ink-3);
+      font-weight: 650;
+      font-size: 12px;
+      padding: 11px 15px;
+      border-bottom: 1px solid var(--border);
+    }
+    .pain-table td {
+      padding: 13px 15px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      line-height: 1.56;
+    }
+    .pain-table tr:last-child td { border-bottom: 0; }
+    .pain-table td:nth-child(1) { width: 19%; font-weight: 680; color: var(--ink); }
+    .pain-table td:nth-child(2) { width: 35%; color: var(--ink-3); }
+    .pain-table td:nth-child(3) { width: 46%; color: var(--ink-2); background: #FAFDFF; }
+    .badge-bad {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 620;
+      color: var(--bad);
+      background: var(--bad-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+    .badge-ok {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 620;
+      color: var(--ok);
+      background: var(--ok-soft);
+      padding: 1px 6px;
+      border-radius: 4px;
+      margin-bottom: 4px;
+    }
+
+    /* Mental Models */
+    .mind-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .mind-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 19px 21px;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .mind-card.span-2 { grid-column: span 2; background: var(--bg-subtle); }
+    .mind-num { font-family: var(--mono); font-size: 11.5px; font-weight: 650; color: var(--ink-3); }
+    .mind-card h3 { font-size: 15.5px; font-weight: 680; letter-spacing: 0; line-height: 1.38; }
+    .mind-card p { font-size: 13.5px; color: var(--ink-2); }
+    .mind-proof {
+      margin-top: 4px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12.5px;
+      color: var(--ink-3);
+    }
+    .mind-proof strong { color: var(--ink); font-weight: 620; }
+
+    /* Architecture Diagram */
+    .arch-diagram {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 22px;
+      background: var(--bg-subtle);
+    }
+    .arch-tier {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 15px 17px;
+    }
+    .arch-tier-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+      font-size: 12px;
+      font-weight: 660;
+      color: var(--ink-3);
+    }
+    .tier-cols-4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .tier-cols-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .arch-chip {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 10px 12px;
+      background: var(--bg-subtle);
+    }
+    .arch-chip b { display: block; font-size: 13px; font-weight: 650; margin-bottom: 2px; }
+    .arch-chip span { font-size: 12px; color: var(--ink-3); display: block; line-height: 1.42; }
+    .arch-arrow {
+      text-align: center;
+      padding: 8px 0;
+      font-family: var(--mono);
+      font-size: 11.5px;
+      color: var(--ink-3);
+    }
+
+    /* Software List & Gallery */
+    .sw-list {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg);
+      margin-bottom: 22px;
+    }
+    .sw-item {
+      padding: 17px 20px;
+      border-bottom: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: 265px minmax(0, 1fr);
+      gap: 20px;
+      align-items: start;
+    }
+    .sw-item:last-child { border-bottom: 0; }
+    .sw-name b { font-size: 14.8px; font-weight: 680; display: block; }
+    .sw-name .stack {
+      display: inline-block;
+      margin-top: 5px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--ink-3);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 4px;
+    }
+    .sw-detail p { font-size: 13.5px; color: var(--ink-2); }
+    .highlights { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+    .pill {
+      font-size: 11.5px;
+      font-weight: 560;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      color: var(--ink-2);
+    }
+    .pill.ok { background: var(--ok-soft); border-color: #A7F3D0; color: var(--ok); }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .shot-card {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+    .shot-img-wrap {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border);
+      cursor: zoom-in;
+      overflow: hidden;
+      height: 310px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .shot-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      transition: transform 180ms ease;
+    }
+    .shot-img-wrap:hover img { transform: scale(1.015); }
+    .shot-cap { padding: 12px 15px; }
+    .shot-cap b { font-size: 13.5px; font-weight: 650; display: block; }
+    .shot-cap span { font-size: 12.2px; color: var(--ink-3); }
+
+    /* Root-Cause Debugging Table */
+    .bug-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      font-size: 13px;
+    }
+    .bug-table th {
+      text-align: left;
+      background: var(--bg-subtle);
+      color: var(--ink-3);
+      font-weight: 620;
+      font-size: 12px;
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .bug-table td {
+      padding: 11px 14px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      color: var(--ink-2);
+    }
+    .bug-table tr:last-child td { border-bottom: 0; }
+    .bug-table td:first-child { font-weight: 640; color: var(--ink); width: 28%; }
+
+    /* CTA Box */
+    .cta-box {
+      background: var(--ink);
+      color: #F8FAFC;
+      border-radius: 10px;
+      padding: 32px 34px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: center;
+    }
+    .cta-box h2 { font-size: 21px; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .cta-box p { font-size: 13.8px; color: #CBD5E1; line-height: 1.65; }
+    .cta-meta {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 16px 18px;
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .cta-meta div { display: flex; justify-content: space-between; gap: 10px; }
+    .cta-meta span { color: #94A3B8; }
+    .cta-meta strong { color: #FFFFFF; font-weight: 560; }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.88);
+      z-index: 200;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      cursor: zoom-out;
+    }
+    .lightbox[hidden] { display: none; }
+    .lightbox img {
+      max-width: 94vw;
+      max-height: 92vh;
+      border-radius: 6px;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+      background: #fff;
+    }
+
+    footer {
+      padding: 26px 0 40px;
+      font-size: 12px;
+      color: var(--ink-3);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media (max-width: 860px) {
+      .proof-grid, .mind-grid, .tier-cols-4, .tier-cols-3, .gallery-grid, .cta-box { grid-template-columns: 1fr; }
+      .mind-card.span-2 { grid-column: auto; }
+      .sw-item { grid-template-columns: 1fr; gap: 8px; }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="nav-brand" href="#top">
+        <span class="nav-badge">E</span>
+        <span id="navBrandName">Ethan Sun · 非编程办公多 AI 实战作品集</span>
+      </a>
+      <nav class="nav-links" id="navLinks"></nav>
+      <div class="lang-toggle" role="group" aria-label="Language">
+        <button type="button" class="active" data-lang="zh">中文</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="appRoot"></main>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <img id="lightboxImg" alt="放大预览" />
+  </div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const CONTENT = {
+        zh: {
+          brand: 'Ethan Sun · 非编程办公多 AI 实战作品集',
+          nav: [
+            ['#breakthrough', '攻克行业痛点'],
+            ['#thinking', '做事思路'],
+            ['#architecture', '共享架构'],
+            ['#software', '6 款自研软件'],
+            ['#debugging', '底层排错'],
+            ['#contact', '合作与联系']
+          ],
+          kicker: '45 天真实非编程办公全链路实战 · 2026-11-04 至 12-19 · 全量脱敏审计通过',
+          heroTitle: 'AI 写代码已经卷到头了，我把「非编程日常办公」的最后一公里打通了。',
+          heroLead: '当前各家 Agent 在编程场景表现极强，但一走出 IDE、进入日常工作文件、企业邮件、在线协同表格、复杂公式 Excel、高层汇报 PPT 与涉密会议纪要，普遍失控翻车——这是全行业最想突破却还没跑通的痛点。我是一名统筹 7 个并行工业交付项目的管理者，45 天内用工业项目管理工程思维搭出了一套多 AI 协同操作系统，让上述日常办公几乎免人工搬砖，人只在最终审核图前拍板。',
+          proofs: [
+            ['6 大非编程场景', '文件 · 邮件 · 在线表 · Excel · PPT · 涉密会议 全自动打通'],
+            ['45 天实装落地', 'DeepSeek / Codex / Antigravity + 豆包/千问 按专长协同'],
+            ['6 套原生系统', '零 Electron · Win32 + WebView2 / 离线 GPU / 办公引擎'],
+            ['降本 60–80%', 'L0–L3 采集漏斗 + 确定性状态机 + 机器硬门禁']
+          ],
+          sec0: {
+            tag: '01 / 直击行业最大痛点',
+            title: '为什么 AI 走出编程就翻车？我是怎么逐项打通的',
+            sub: '代码有编译器和单测兜底，非编程办公没有——我亲手为日常办公补齐了这套“编译器级”的确定性底座与硬门禁。'
+          },
+          painCols: ['日常办公核心场景', '各家 AI 普遍翻车的行业痛点', '我已跑通的工程化全自动方案（近乎免人工处理）'],
+          pains: [
+            [
+              '海量业务文件与档案',
+              '归档乱位、版本互相覆盖、AI 误改正式原件；翻上千份 PDF/Word 狂烧 Token，硬转扫描件还容易胡编乱造',
+              '自研原生「项目文件管理助手」：173 槽位外置规则引擎 + 写时五处强一致原子同步 + 正式资料库对 AI 严格只读 + 准确性优先离线 MD 镜像（纯文本秒读，扫描件与图纸强制直读原件）'
+            ],
+            [
+              '钉钉在线表与复杂公式 Excel',
+              '脚本写入清空公式缓存致总价变空白、钉钉在线表报 #VALUE! 弹拉线与文本日期黄三角、AI 越权乱改领导定级与基线',
+              '自研钉钉在线表格本地先审后推 CLI + 保存后 XML 防错守卫 + Excel COM 公式重算断言；内置 10 项机器硬门禁（锁领导定级与基线、禁露敏感供应商名、外发自动清隐藏列）'
+            ],
+            [
+              '高层汇报与商务 PPT',
+              '返工 30 轮还不能用、脚本删模板页致文件损坏、满屏堆字表格与空洞黑话',
+              '30 轮改稿复盘沉淀四步门禁（查 Excel 隐藏行 → 逐页大纲 → 先出 2 页真实 PowerPoint 渲染样页送审 → 全稿）+ 禁删母版 + 无头浏览器 @2x 高清 SVG 穿透图 + 禁忌词机器审计'
+            ],
+            [
+              '企业日常邮件收发',
+              '不敢让 AI 发邮件：怕收件人写错、排版丑陋、或越权私自发出造成商务事故',
+              '自研企业邮箱纯文本协作 CLI：AI 读信、按统一排版规范直写邮箱草稿箱并本地生成可视化审核截图，人看图点头后一键直发并自动清理原草稿'
+            ],
+            [
+              '涉密办公会议与纪要',
+              '涉密会议不敢传云端转写、共享屏幕投屏时悬浮录音条穿帮尴尬、AI 纪要重复啰嗦还爱脑补',
+              '自研本地离线会议助手：watchdog 1.5s 崩溃续录 + Win11 硬件防投屏隐形灵动岛 + 零 COM 崩溃双路录音 + 本机 RTX 显卡离线 FunASR 转写（完即释放 100% 显存）→ 自动对接无重复三段式出 Word / PDF / 邮件'
+            ],
+            [
+              '多 AI 失忆与并发撞车',
+              '换个对话或换家模型就失忆，规矩反复讲十遍，多家 AI 同时改共享文件互相覆盖',
+              '搭建纯文件共享底座：1 份单写源规则预览同步 + 21 个跨家共享 Skill（6 处系统联接点）+ 零黑盒四层记忆 + 12 类 CreateNew 原子资源锁 + 15 项命令行与桌面同源体检'
+            ]
+          ],
+          sec1: { tag: '02 / 核心做事思路', title: '把工业项目管理降维用到多 AI 治理', sub: '提示词只是一次性的；决定长期上限的，是工作环境、可真失败的验证机制与治理制度。' },
+          principles: [
+            {
+              n: '心法 01',
+              t: '确定性底座兜底不确定模型，不靠“求模型别出错”',
+              p: '大模型天生概率输出，正式办公要求 100% 可靠。我把模型推理（不确定部分）锁进原子锁、只读红线、XML 守卫与真实渲染审计（确定性部分）之内。',
+              proof: '实证：30 轮 PPT 改稿审计发现 24 轮源于隐性标准未前置；把标准写成门禁脚本与先审样页流程后，返工率断崖式下降。'
+            },
+            {
+              n: '心法 02',
+              t: '零黑盒与“可真失败”的实证验收铁律',
+              p: '绝不听 AI 口头宣称“已完成”。每条检查与防线上线前必须故意喂入坏样本证明真能拦截报错。',
+              proof: '实证：外部第三方记忆服务因 401 静默失效多日后立即废弃，改用透明可搜索的纯文件记忆与「5 桶分流 · 先审后写」机制。'
+            },
+            {
+              n: '心法 03',
+              t: '准确性永远高于省 Token，绝不为了便宜牺牲事实',
+              p: '在真实企业交付中，编造一个交期或金额的代价远大于省下的几毛钱 Token。',
+              proof: '实证：资料库离线 MD 镜像只转能 100% 保真的文档，扫描件与复杂图纸明确进未转换清单直读原件；资料不足强制明说「资料不足」。'
+            },
+            {
+              n: '心法 04',
+              t: '拒绝失控的“自由总管 AI”，用确定性状态机 + 异构红队',
+              p: '评估并否决无约束多 AI 互相派单（易漂移、空烧预算、不可复现）。改用 JSON 确定性串行调度 + 自动测试打回 + 跨厂商只读红队审查。',
+              proof: '实证：叠加 L0–L3 采集漏斗与三明治分层配模（旗舰只卡头尾契约与终审，主力跑中间 80%），实测压降 60–80% 成本。'
+            },
+            {
+              n: '心法 05 · 底层习惯',
+              t: '三次法则制度化与“站在后天看明天”的终局视野',
+              p: '同一要求重复说到第三遍立刻沉淀进单写源规则或共享 Skill；提前完成 19/19 零失误三盘物理分家与三仓交付隔离（工作 / 软件 / 自媒体绝不混放），为后续任意新一代强模型即插即用铺平道路。',
+              proof: '结果：任何新模型客户端接入这套纯文件底座只需 5 分钟，瞬间继承全部 21 个共享 Skill、办公红线、踩坑记忆与工具连接器。',
+              span: true
+            }
+          ],
+          sec2: { tag: '03 / 系统架构', title: '本机多 AI 共享操作系统（按专长分工 · 零厂商锁定）', sub: '严格区分「电脑级纯文件共享底座」与「前端桌面软件」——按真实任务特性选最合适的大模型，新模型接入 5 分钟即获同等企业办公生产力。' },
+          archTiers: {
+            t1: ['第 3 层 · 真实多模型分工协同（唯一名单源 agents.json）', '谁强用谁，拒绝单一厂商绑定'],
+            agents: [
+              ['DeepSeek (DSH)', '周报 · PPT · 表格主力：项目群汇报、复杂公式表格、共享运行时与只读红队'],
+              ['OpenAI Codex (GPT)', '核心编程主力：Win32/WebView2 桌面开发、自动化门禁脚本与底层系统排错'],
+              ['Google Antigravity (Gemini)', '综合 · 编排主力：复杂多步推演、视觉审图核验、文档体系梳理与跨插件串联'],
+              ['专项模型与办公连接器', '字节火山方舟（TTS 2.0 / 顾问 / 生图）· 阿里钉钉表与千问 MCP · 本机 RTX 离线 ASR']
+            ],
+            arrow1: '↓ 所有模型读写同一套纯文件共享治理底座，改一处全员同步生效 ↓',
+            t2: ['第 2 层 · 纯文件共享治理底座（非编程办公的“编译器”）', '单一事实源'],
+            hub: [
+              ['顶层规则单写源', '红线规则与公文文风单源维护 -> 预览差异 -> 自动同步并记账'],
+              ['21 个跨家共享 Skill', '周报/钉钉表/PPT/纪要/邮件/视频/运维 1 处维护，6 处系统联接点同步'],
+              ['四层纯文件记忆', '稳定偏好 + <=2行踩坑库 + 22 张标准操作卡 + 7 个按需项目态势卡'],
+              ['12 把锁 & 15 项体检', 'CreateNew 原子并发锁（带心跳续租）+ 命令行与桌面同源健康引擎']
+            ],
+            arrow2: '↓ 由物理边界隔离与高频办公 CLI 连接器托底 ↓',
+            t3: ['第 1 层 · 物理安全边界与非编程办公执行连接器', '零误改 · 零泄密'],
+            guards: [
+              ['业务资料库永久只读', '正式档案库对 AI 严格只读；工作 / 软件 / 自媒体三类成品物理分仓'],
+              ['办公软件防错连接器', '钉钉表格先审后推 CLI + XML 守卫 + 企业邮箱审图 CLI + 豆包 TTS 2.0'],
+              ['定向 Git 与备份治理', '持 git 锁按路径提交、凭据拦截、所有临时备份强制带 _backup.json 溯源']
+            ]
+          },
+          sec3: { tag: '04 / 自研落地产品', title: '6 套原生桌面软件与办公引擎（含实机证据）', sub: '放弃臃肿 Electron，统一采用原生 Python ctypes Win32 + Edge WebView2 或超轻量托盘/无窗口引擎，全部配齐说明书、进度文件与可真失败冒烟测试。' },
+          softwares: [
+            {
+              name: '项目文件管理助手（V3.0 · 38 版打磨）',
+              stack: 'Win32 ctypes + WebView2 + SQLite FTS5',
+              desc: '面向 7 个并行工业项目 173 个标准文件槽位的规则驱动归档软件，彻底解决非编程场景下 AI 找文件慢、改坏原件和目录混乱痛点。',
+              pills: ['写时五处强一致原子事务', '准确性优先离线 MD 镜像', '双库物理隐私防火墙', '11/11 自检全绿']
+            },
+            {
+              name: '本地离线隐私会议助手（V1.1）',
+              stack: 'Win11 防投屏灵动岛 + RTX 离线 FunASR',
+              desc: '超轻量守护进程 1.5s 崩溃自愈 + 45s 无损续录；采用 Win11 WDA_EXCLUDEFROMCAPTURE 让灵动岛在投屏共享桌面时 100% 隐形，本机显卡离线转写完即释放全部显存。',
+              pills: ['硬件级防投屏隐形', '零 COM 崩溃双路流式录音', '纯离线 RTX FunASR', '自动衔接三步纪要流']
+            },
+            {
+              name: 'AI 总控台（前端可视化与运维面板）',
+              stack: 'Win32 云母宿主 + WebView2 + 28 异步 RPC',
+              desc: '清晰定位为“前端显示与操作面板”：可视化展示整机 AI 架构、6 套自研软件状态、15 项同源体检、一键复制任意 Agent 维护提示词与 5 层网络排障。',
+              pills: ['只读监控 + 白名单脚本', '一键复制跨家维护词', '同源 wshealth 体检库']
+            },
+            {
+              name: '自媒体工作台 & 18 工序代码级视频工作室',
+              stack: 'HyperFrames (GSAP) + Remotion + 豆包 2.0',
+              desc: '围绕个人分享账号搭建的自动化内容工厂：敏感词零回显脱敏闸门、崩溃前像日志、创意隔离红线、豆包 TTS 2.0 字词级对轴、Doubao Seed 2.1 Pro / Seedream 5.5 剧组协同及 200Hz+ 手机外放混音质检。',
+              pills: ['敏感词零回显闸门', '18 工序状态机', '10+ 部代码生成成片']
+            },
+            {
+              name: '非编程办公连接器矩阵（表格 / 邮件 / PPT 门禁）',
+              stack: '钉钉双模式 CLI + XML 守卫 + 企业邮箱审图流',
+              desc: '专为日常非编程办公打造的防错执行层：钉钉在线表先拉本地审后推 + Excel COM 公式重算断言、企业邮箱可视化审图草稿流、PPT 模板四步法与无头渲染视觉校验。',
+              pills: ['10 项周报硬门禁', '消灭过时值与黄三角', '审图拍板后再发信']
+            },
+            {
+              name: '确定性 AI 接力引擎（ai-relay）',
+              stack: '无窗口 JSON 调度器 + 异构只读红队',
+              desc: '按写死 JSON 流程串行调度国产/海外多模型执行，结合自动测试打回、跨厂商只读红队审查与 --sabotage 故障注入自证，彻底杜绝多 AI 互聊漂移。',
+              pills: ['不做失控总经理 AI', '--sabotage 故障自证', '三明治配模省 60–80%']
+            }
+          ],
+          gallery: [
+            { img: 'assets/01-enterprise-archive-assistant.webp', t: '项目文件管理助手 · 脱敏实机首页', d: '38 版精雕原生 Win32 + WebView2 界面，7 个商业项目已全部脱敏替换，实现拖入精准归档、正式/个人双库隔离与离线 MD 镜像。点击放大。' },
+            { img: 'assets/03-creator-workbench-overview.webp', t: '自媒体工作台 · 今日总览与选题管线', d: '清晰展示选题进度、人工拍板升级红线与发布后数据复盘总览。' },
+            { img: 'assets/04-video-studio-18step-pipeline.webp', t: '18 工序视频工作室 · 人工终审关口 G6', d: '实时双进度条、四件套成果预览审核区与制作中实时向导演纠偏而不必推倒重来。' },
+            { img: 'assets/05-analytics-review-dashboard.webp', t: '多轮数据复盘与自动化导出看板', d: '支持 24h / 72h / 7 天多节点增量复盘曲线对比与专用无窗口报表同步。' }
+          ],
+          sec4: { tag: '05 / 真实工程排错实证', title: '6 项追到操作系统与协议层的排错履历', sub: '体系里的每一条防错脚本都不是纸上谈兵，而是真实办公踩坑后一竿子追到根因并永久固化的结果。' },
+          bugsHead: ['真实遇到的故障现象', '定位到的底层根因', '永久固化的体系化反制'],
+          bugs: [
+            ['钉钉上传型 Excel 公式变 #VALUE! 与过时拉线', 'openpyxl 保存清空 <v> 缓存；手动保存残留 t="s" 与文本日期触发黄三角', 'Excel COM 重算缓存断言 + 保存后 XML 防错守卫脚本'],
+            ['Win32 + WebView2 跨 125% ↔ 100% 屏黑白屏', '异构 DPI 切换致 WebView2 渲染面掉死；副屏还原坐标命中主屏裁成 8px 窄条', 'WS_OVERLAPPEDWINDOW + 380ms 防抖重建控制器 + MonitorFromRect'],
+            ['豆包 TTS 2.0 报 403 与无状态网关对话串台', 'urllib 自动改小写导致鉴权拒签；辅助标题请求借用主通道引发串台', '换 http.client 保留 Header 大小写；配置文件独立隔离标题路由'],
+            ['工作区迁移遇近 2 万个联接点递归踩雷', 'pnpm 目录含 19,894 个 NTFS Junction，盲目递归复制/删除会写爆真身', '强制 robocopy /XJ，删除前必验 LinkType 并仅用安全指令移除'],
+            ['跨 AI 调用共享 Node / FFmpeg 报 0xC0000142', '共享工具目录继承了 Windows Low 完整性标签，导致子进程 DLL 初始化失败', '用 icacls 根治 Medium 完整性并纳入 doctor.py 自动体检'],
+            ['本地 TUN 虚拟网卡测死端口误报 1ms 连通', 'Mihomo TUN 先在本地 1ms 完成虚拟 TCP 握手，遮蔽了远端 22 端口实际超时', '探针改用绑定本机物理网卡直连 + 真实 TLS/SSH 握手往返测速']
+          ],
+          ctaTitle: '极度热爱 AI 的非编程办公实战构建者 · 开放岗位、抢先内测与标杆共创',
+          ctaDesc: '我每天都在真实高强度工作里把最前沿的大模型与日常文件、邮件、表格、PPT、会议深度打通。非常期待作为贵司新一代办公 Agent / 大模型的抢先内测共创者、行业落地标杆案例，或围绕 AI 产品 / 行业解决方案 / 生态合作深入交流。',
+          ctaMeta: [
+            ['署名', 'Ethan Sun'],
+            ['核心优势', '打通非编程日常办公全链路 · 多 AI 确定性治理'],
+            ['联系邮箱', 'eeethan6889@gmail.com']
+          ],
+          footerL: 'Ethan Sun · 全脱敏非编程办公多 AI 实战作品集（2026-12）· 零外网依赖离线直开',
+          footerR: '详细中英文架构白皮书见同级 docs/ 目录'
+        },
+
+        en: {
+          brand: 'Ethan Sun · Non-Coding AI Portfolio',
+          nav: [
+            ['#breakthrough', 'Bottleneck'],
+            ['#thinking', 'Thinking'],
+            ['#architecture', 'Shared OS'],
+            ['#software', '6 Systems'],
+            ['#debugging', 'Root Causes'],
+            ['#contact', 'Contact']
+          ],
+          kicker: '45-Day Real-World Non-Coding Production Build · Nov 4 – Dec 19, 2026 · Fully Sanitized',
+          heroTitle: 'Coding Agents Are Solved. I Solved Everyday Non-Coding Office Automation.',
+          heroLead: 'Frontier AI agents excel inside code IDEs, yet 99% break down the moment they touch everyday business operations — project archives, enterprise emails, cloud spreadsheets, formula-heavy Excel, executive PPTs, and confidential meetings. As an industrial program manager overseeing 7 parallel smart-equipment projects, I engineered a deterministic Multi-Agent OS in 45 days that automates these daily workflows end-to-end with near-zero manual busywork.',
+          proofs: [
+            ['6 Office Workflows', 'Files · Email · Cloud Sheets · Excel · PPT · Offline Meetings'],
+            ['45 Days Shipped', 'Production-proven on DeepSeek, Codex, Antigravity & Ark/Qwen'],
+            ['6 Native Systems', 'Zero-Electron Win32 + WebView2 / Local GPU / Office CLIs'],
+            ['60–80% Less Cost', 'Via L0–L3 funnel, deterministic state machines & hard gates']
+          ],
+          sec0: {
+            tag: '01 / Solving AI Labs\' #1 Bottleneck',
+            title: 'Why Agents Break Outside Coding — And How I Fixed Every Link',
+            sub: 'Software code has compilers and unit tests; office work does not. I built the missing deterministic "compiler layer" for real-world office operations.'
+          },
+          painCols: ['Daily Office Workflow', 'Why Frontier AI Usually Fails', 'My Production-Proven Automated Solution'],
+          pains: [
+            [
+              'Enterprise Files & Archives',
+              'Misfiling, overwritten versions, corrupted originals; scanning 1,000+ docs burns tokens and blind OCR hallucinates',
+              'Native Project Archive Assistant: 173-slot external rules + 5-layer write-time atomic sync + strict read-only library + Accuracy-First Offline MD Mirror (clean text mirrored; scans/drawings flagged for direct inspection)'
+            ],
+            [
+              'Cloud Sheets & Formula Excel',
+              'Scripts wipe formula caches (blank totals), trigger #VALUE! / yellow warnings, or overwrite executive baselines',
+              'Local-first Cloud Sheet CLI + XML post-save guard + Excel COM recalculation assertions; 10 automated hard gates locking baseline rows, blocking supplier leaks, and stripping hidden columns'
+            ],
+            [
+              'Executive PPT Decks',
+              '30+ painful revision rounds, broken .pptx files from deleting master slides, cluttered text tables',
+              '4-Stage Gate born from auditing 30 revision rounds: source hidden-row check -> outline -> 2-page real PowerPoint visual sample -> full deck + immutable masters + @2x SVG engineering diagrams + automated validator'
+            ],
+            [
+              'Enterprise Email Operations',
+              'Fear of wrong recipients, broken styling, or unauthorized external sends causing business incidents',
+              'Enterprise Mail CLI: agents read threads, write styled HTML directly into Drafts, and render a local visual proof screenshot — human approves visually, then one-click send & auto-clean draft'
+            ],
+            [
+              'Confidential Meetings & Minutes',
+              'Cannot upload sensitive audio to cloud ASR; floating recorder bars leak on screen share; repetitive summaries',
+              'Local Privacy Meeting Assistant: 1.5s watchdog crash resume + Win11 WDA_EXCLUDEFROMCAPTURE screen-share-invisible overlay + local RTX GPU offline FunASR (100% VRAM freed) -> zero-duplication Word / PDF / Email pipeline'
+            ],
+            [
+              'Multi-Agent Drift & Amnesia',
+              'New sessions or models forget rules, repeat mistakes, and overwrite shared files concurrently',
+              'Plain-file governance substrate: single-source rule sync + 21 OS-junctioned skills + 4-tier zero-black-box memory + 12 CreateNew atomic locks + 15-check unified health engine'
+            ]
+          ],
+          sec1: { tag: '02 / Mental Models', title: 'Industrial Program Management Applied to AI Governance', sub: 'Prompts are ephemeral. Operating environments, falsifiable verification, and deterministic guardrails compound.' },
+          principles: [
+            {
+              n: 'PRINCIPLE 01',
+              t: 'Deterministic Infrastructure Over Model Optimism',
+              p: 'Models are probabilistic; business delivery cannot be. I wrap probabilistic reasoning inside atomic locks, read-only vaults, XML guards, and real render audits.',
+              proof: 'Evidence: Auditing 30 rounds of PPT revisions showed 24 came from unstated standards; codifying a 4-stage gate ended blind rework.'
+            },
+            {
+              n: 'PRINCIPLE 02',
+              t: 'Zero Black Boxes & Falsifiable Verification',
+              p: 'Never trust an agent claiming "Done." Every gate must prove it genuinely fails on injected bad samples before earning trust.',
+              proof: 'Evidence: Replaced a silent-failing HTTP 401 external memory service with transparent plain-file memory governed by a 5-bucket review-before-write protocol.'
+            },
+            {
+              n: 'PRINCIPLE 03',
+              t: 'Accuracy Always Beats Token Savings',
+              p: 'Cost shortcuts that corrupt ground truth cost far more than tokens saved.',
+              proof: 'Evidence: Accuracy-First Offline Markdown Mirror converts only high-fidelity docs and flags scans/drawings for direct original inspection.'
+            },
+            {
+              n: 'PRINCIPLE 04',
+              t: 'Deterministic State Machines + Heterogeneous Red-Teaming',
+              p: 'Rejected unconstrained "General Manager AI" chatter (drifts, burns budget). Replaced with JSON state-machine pipelines + code retries + cross-vendor read-only red-team review.',
+              proof: 'Evidence: Paired with an L0–L3 funnel and Sandwich Routing, this reduced token spend by 60–80%.'
+            },
+            {
+              n: 'PRINCIPLE 05 · CORE HABIT',
+              t: 'Rule of Three & Vendor-Agnostic Portability',
+              p: 'Any instruction repeated 3 times is promoted to a single-source rule or shared Skill. Executed a 19/19 zero-loss hardware partition migration separating OS, unified AI homes, read-only archives, and three isolated deliverable vaults.',
+              proof: 'Result: Onboarding any new frontier AI client takes 5 minutes — it immediately inherits all 21 shared skills, office connectors, pitfall memory, and atomic lock protocols.',
+              span: true
+            }
+          ],
+          sec2: { tag: '03 / System Architecture', title: 'Vendor-Agnostic Local Multi-Agent OS', sub: 'Strict architectural separation: the headless file-based OS runs independently underneath; desktop consoles are purely UI control panels built on top.' },
+          archTiers: {
+            t1: ['LAYER 3 · REAL MULTI-MODEL SPECIALIZATION (agents.json — Single Roster)', 'Best Model Per Task · Zero Lock-In'],
+            agents: [
+              ['DeepSeek (DSH)', 'Reports, PPTs & spreadsheets: weekly trackers, shared runtime & read-only red-team'],
+              ['OpenAI Codex (GPT)', 'Core coding & debugging: native Win32/WebView2 apps, hard-gate scripts & OS fixes'],
+              ['Google Antigravity (Gemini)', 'General orchestration: multi-step reasoning, visual QA & cross-plugin workflows'],
+              ['Specialized Connectors', 'ByteDance Ark/Doubao (TTS 2.0 & media) · DingTalk/Qwen MCP · Local RTX FunASR']
+            ],
+            arrow1: '↓ All agents operate over one shared plain-file governance substrate ↓',
+            t2: ['LAYER 2 · SHARED PLAIN-FILE SUBSTRATE (The Missing "Compiler" for Office Work)', 'Single Source of Truth'],
+            hub: [
+              ['Single-Source Rules', 'Core red-lines & tone standards -> dry-run diff -> auto-synced + CHANGELOG'],
+              ['21 Shared Skills', '1 source folder mapped to all IDEs & CLIs via 6 NTFS junctions'],
+              ['4-Tier File Memory', 'Preferences + <=2-line Pitfalls + 22 Knowledge Cards + 7 Project Context Cards'],
+              ['12 Locks & 15 Checks', 'CreateNew atomic locks with TTL renewal + CLI/UI shared health engine']
+            ],
+            arrow2: '↓ Enforced by physical isolation & production office CLI connectors ↓',
+            t3: ['LAYER 1 · PHYSICAL BOUNDARIES & OFFICE EXECUTION CONNECTORS', 'Zero-Leak Security'],
+            guards: [
+              ['Read-Only Business Vault', 'Zero agent write access to official archives; 3 isolated deliverable vaults'],
+              ['Office Automation CLIs', 'DingTalk Sheet sync + XML guard, Enterprise Mail visual-proof CLI, Doubao TTS 2.0'],
+              ['Scoped Git & Backups', 'Scoped git add with git lock, secret blockers, mandatory _backup.json metadata']
+            ]
+          },
+          sec3: { tag: '04 / Shipped Products', title: '6 Native Desktop Apps & Office Engines (With Live Evidence)', sub: 'Zero Electron bloat. Built directly on Python ctypes Win32 + Edge WebView2, lightweight trays, and headless CLI engines with universal cross-AI specs.' },
+          softwares: [
+            {
+              name: 'Enterprise Project Archive Assistant (V3.0 · 38 UI Iterations)',
+              stack: 'Win32 ctypes + WebView2 + SQLite FTS5',
+              desc: 'Rule-driven archiving across 173 standardized slots for 7 parallel industrial projects, solving slow AI search and accidental file corruption.',
+              pills: ['5-Layer Write-Time Atomic Sync', 'Accuracy-First Offline MD Mirror', 'Isolated Privacy Vault', '11/11 --doctor OK']
+            },
+            {
+              name: 'Local Privacy-First Meeting Assistant (V1.1)',
+              stack: 'Win11 Invisible Overlay + Local RTX FunASR',
+              desc: '1.5s watchdog crash auto-heal + 45s lossless resume. Uses Win11 WDA_EXCLUDEFROMCAPTURE so the Dynamic-Island bar stays 100% invisible on screen share; local GPU ASR frees 100% VRAM upon exit.',
+              pills: ['Screen-Share Invisible UI', 'Zero-COM Crash Audio Stream', 'Offline RTX FunASR', 'Auto 3-Step Minutes Flow']
+            },
+            {
+              name: 'AI Workspace Console (Frontend Control Panel)',
+              stack: 'Win32 Mica + WebView2 + 28 Async RPCs',
+              desc: 'Cleanly separated frontend panel visualizing machine AI architecture, all 6 in-house systems, 15-check health matrix, one-click cross-agent maintenance prompts, and 5-layer network diagnostics.',
+              pills: ['Read-Only Safety Model', 'One-Click Handoff Prompts', 'Shared wshealth Engine']
+            },
+            {
+              name: 'Creator Workbench & 18-Stage Code-as-Video Studio',
+              stack: 'HyperFrames (GSAP) + Remotion + Doubao 2.0',
+              desc: 'Automated content factory with zero-echo redaction gates, crash-recovery journals, Creativity Isolation, Doubao TTS 2.0 word-level alignment, Doubao Seed 2.1 Pro / Seedream 5.5 routing, and 200Hz+ mobile-speaker mixing.',
+              pills: ['Zero-Echo Redaction Gate', '18-Stage State Machine', '10+ Shipped Code Videos']
+            },
+            {
+              name: 'Non-Coding Office Connectors (Sheets / Mail / PPT Gates)',
+              stack: 'Dual-Mode Cloud Sheet CLI + XML Guard + Visual Mail Flow',
+              desc: 'Deterministic guardrails for everyday office files: local-first cloud spreadsheet diff & push + Excel COM recalculation, visual-proof email drafts, and 4-stage PPT visual auditing.',
+              pills: ['10 Weekly-Report Hard Gates', 'Zero #VALUE! / Stale Caches', 'Visual Approval Before Send']
+            },
+            {
+              name: 'Deterministic AI Relay Engine (ai-relay)',
+              stack: 'Headless JSON Orchestrator + Read-Only Red Team',
+              desc: 'Serial JSON pipeline runner coordinating heterogeneous models with automated test retries, cross-vendor red-team review, and falsifiable --sabotage verification.',
+              pills: ['No Unbounded Manager AI', 'Falsifiable --sabotage Test', '60–80% Lower Token Spend']
+            }
+          ],
+          gallery: [
+            { img: 'assets/01-enterprise-archive-assistant.webp', t: 'Enterprise Project Archive Assistant — Live Sanitized UI', d: '38-iteration native Win32 + WebView2 interface managing 7 sanitized projects with atomic archiving and offline MD mirror. Click to zoom.' },
+            { img: 'assets/03-creator-workbench-overview.webp', t: 'Creator Workbench — Daily Pipeline & Review', d: 'Topic Kanban, human-only promotion gates, and post-publish analytics.' },
+            { img: 'assets/04-video-studio-18step-pipeline.webp', t: '18-Stage Video Studio — Human-in-the-Loop Gate G6', d: 'Dual live progress bars, 4-asset review deck, and mid-flight director steering.' },
+            { img: 'assets/05-analytics-review-dashboard.webp', t: 'Multi-Checkpoint Analytics & Automated Export', d: '24h / 72h / 7-day incremental curve comparison and headless creator-center export.' }
+          ],
+          sec4: { tag: '05 / Real Debugging Track Record', title: '6 Hard-Won OS & Protocol Root Causes', sub: 'Every guardrail was forged from real production failures traced down to the OS, protocol, or XML layer.' },
+          bugsHead: ['Failure Mode Encountered', 'Root Cause Traced', 'Permanent Systemic Fix'],
+          bugs: [
+            ['Cloud spreadsheet #VALUE! & stale-value warnings', 'openpyxl clears <v> formula caches; manual save leaves t="s" & text-date warnings', 'Automated Excel COM recalculation + post-save XML guard (t="str", calcPr=auto)'],
+            ['Win32 + WebView2 black/white screen across 125% <-> 100% monitors', 'WebView2 surface dies on heterogeneous DPI switch; MonitorFromWindow clipped restore to 8px', 'WS_OVERLAPPEDWINDOW + 380ms debounced recreate_controller() + MonitorFromRect'],
+            ['TTS 2.0 HTTP 403 & stateless gateway cross-talk', 'urllib lowercased auth headers; auxiliary title requests hijacked active stateless sessions', 'Switched to case-preserving http.client; isolated title routing in config'],
+            ['NTFS junction explosion during workspace migration', 'pnpm held 19,894 junctions; recursive copy/delete risked blowing up targets', 'Mandatory robocopy /XJ + pre-delete LinkType verification guard'],
+            ['Cross-agent CLI crash (0xC0000142) on shared Node/FFmpeg', 'Shared toolchain folder inherited Windows Low Integrity ACL label, blocking DLL init', 'Root-fixed via icacls /setintegritylevel (OI)(CI)M and codified in doctor.py'],
+            ['Local TUN virtual NIC reporting 1ms false-positive on dead ports', 'Mihomo TUN finishes virtual TCP handshake in 1ms before upstream times out', 'Physical-NIC-bound socket probe + real TLS/SSH handshake RTT']
+          ],
+          ctaTitle: 'Obsessive Non-Coding AI Builder · Open to Early Access, Co-Creation & Roles',
+          ctaDesc: 'I bridge frontier models with messy real-world enterprise office workflows every single day. Open to Early Access / Trusted Tester programs, benchmark case studies, or Applied AI / Product / Solutions / Developer Relations roles.',
+          ctaMeta: [
+            ['Name', 'Ethan Sun'],
+            ['Specialty', 'End-to-End Non-Coding Office Automation · Multi-Agent Governance'],
+            ['Email', 'eeethan6889@gmail.com']
+          ],
+          footerL: 'Ethan Sun · Sanitized Non-Coding AI Systems Portfolio (Dec 2026) · Offline Zero-CDN',
+          footerR: 'Full bilingual whitepapers included in docs/'
+        }
+      };
+
+      let lang = new URLSearchParams(location.search).get('lang') === 'zh' ? 'zh' : 'en';
+
+      function esc(s) {
+        return String(s == null ? '' : s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+      }
+
+      function render() {
+        const d = CONTENT[lang];
+        document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+        document.getElementById('navBrandName').textContent = d.brand;
+        document.getElementById('navLinks').innerHTML = d.nav.map(x => '<a href="' + x[0] + '">' + esc(x[1]) + '</a>').join('');
+        document.querySelectorAll('[data-lang]').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+
+        document.getElementById('appRoot').innerHTML = `
+          <div class="container">
+            <section class="hero" id="top">
+              <div class="hero-kicker">${esc(d.kicker)}</div>
+              <h1>${esc(d.heroTitle)}</h1>
+              <p class="hero-lead">${esc(d.heroLead)}</p>
+              <div class="proof-grid">
+                ${d.proofs.map(p => `<div class="proof-cell"><div class="proof-val num">${esc(p[0])}</div><div class="proof-lbl">${esc(p[1])}</div></div>`).join('')}
+              </div>
+            </section>
+
+            <section class="block" id="breakthrough">
+              <div class="sec-head">
+                <div><div class="sec-tag">${esc(d.sec0.tag)}</div><h2>${esc(d.sec0.title)}</h2></div>
+                <p>${esc(d.sec0.sub)}</p>
+              </div>
+              <table class="pain-table">
+                <thead><tr>${d.painCols.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${d.pains.map(r => `
+                    <tr>
+                      <td>${esc(r[0])}</td>
+                      <td><div class="badge-bad">${lang === 'zh' ? '行业痛点' : 'Industry Pain'}</div><div>${esc(r[1])}</div></td>
+                      <td><div class="badge-ok">${lang === 'zh' ? '已打通全自动方案' : 'Solved End-to-End'}</div><div>${esc(r[2])}</div></td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </section>
+
+            <section class="block" id="thinking">
+              <div class="sec-head">
+                <div><div class="sec-tag">${esc(d.sec1.tag)}</div><h2>${esc(d.sec1.title)}</h2></div>
+                <p>${esc(d.sec1.sub)}</p>
+              </div>
+              <div class="mind-grid">
+                ${d.principles.map(p => {
+                  const sepIdx = p.proof.search(/[:：]/);
+                  const head = sepIdx > -1 ? p.proof.slice(0, sepIdx + 1) : '';
+                  const tail = sepIdx > -1 ? p.proof.slice(sepIdx + 1) : p.proof;
+                  return `
+                  <article class="mind-card${p.span ? ' span-2' : ''}">
+                    <div class="mind-num">${esc(p.n)}</div>
+                    <h3>${esc(p.t)}</h3>
+                    <p>${esc(p.p)}</p>
+                    <div class="mind-proof"><strong>${esc(head)}</strong>${esc(tail)}</div>
+                  </article>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+
+            <section class="block" id="architecture">
+              <div class="sec-head">
+                <div><div class="sec-tag">${esc(d.sec2.tag)}</div><h2>${esc(d.sec2.title)}</h2></div>
+                <p>${esc(d.sec2.sub)}</p>
+              </div>
+              <div class="arch-diagram">
+                <div class="arch-tier">
+                  <div class="arch-tier-head"><span>${esc(d.archTiers.t1[0])}</span><span>${esc(d.archTiers.t1[1])}</span></div>
+                  <div class="tier-cols-4">
+                    ${d.archTiers.agents.map(a => `<div class="arch-chip"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join('')}
+                  </div>
+                </div>
+                <div class="arch-arrow">${esc(d.archTiers.arrow1)}</div>
+                <div class="arch-tier" style="border-color: var(--border-strong);">
+                  <div class="arch-tier-head"><span>${esc(d.archTiers.t2[0])}</span><span>${esc(d.archTiers.t2[1])}</span></div>
+                  <div class="tier-cols-4">
+                    ${d.archTiers.hub.map(h => `<div class="arch-chip"><b>${esc(h[0])}</b><span>${esc(h[1])}</span></div>`).join('')}
+                  </div>
+                </div>
+                <div class="arch-arrow">${esc(d.archTiers.arrow2)}</div>
+                <div class="arch-tier">
+                  <div class="arch-tier-head"><span>${esc(d.archTiers.t3[0])}</span><span>${esc(d.archTiers.t3[1])}</span></div>
+                  <div class="tier-cols-3">
+                    ${d.archTiers.guards.map(g => `<div class="arch-chip"><b>${esc(g[0])}</b><span>${esc(g[1])}</span></div>`).join('')}
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="block" id="software">
+              <div class="sec-head">
+                <div><div class="sec-tag">${esc(d.sec3.tag)}</div><h2>${esc(d.sec3.title)}</h2></div>
+                <p>${esc(d.sec3.sub)}</p>
+              </div>
+              <div class="sw-list">
+                ${d.softwares.map(s => `
+                  <div class="sw-item">
+                    <div class="sw-name"><b>${esc(s.name)}</b><span class="stack">${esc(s.stack)}</span></div>
+                    <div class="sw-detail">
+                      <p>${esc(s.desc)}</p>
+                      <div class="highlights">${s.pills.map((x, idx) => `<span class="pill${idx === 0 ? ' ok' : ''}">${esc(x)}</span>`).join('')}</div>
+                    </div>
+                  </div>
+                `).join('')}
+              </div>
+              <div class="gallery-grid">
+                ${d.gallery.map(g => `
+                  <figure class="shot-card">
+                    <div class="shot-img-wrap" data-zoom="${esc(g.img)}"><img src="${esc(g.img)}" alt="${esc(g.t)}" loading="lazy" /></div>
+                    <figcaption class="shot-cap"><b>${esc(g.t)}</b><span>${esc(g.d)}</span></figcaption>
+                  </figure>
+                `).join('')}
+              </div>
+            </section>
+
+            <section class="block" id="debugging">
+              <div class="sec-head">
+                <div><div class="sec-tag">${esc(d.sec4.tag)}</div><h2>${esc(d.sec4.title)}</h2></div>
+                <p>${esc(d.sec4.sub)}</p>
+              </div>
+              <table class="bug-table">
+                <thead><tr>${d.bugsHead.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+                <tbody>
+                  ${d.bugs.map(r => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('')}
+                </tbody>
+              </table>
+            </section>
+
+            <section class="block" id="contact">
+              <div class="cta-box">
+                <div>
+                  <h2>${esc(d.ctaTitle)}</h2>
+                  <p>${esc(d.ctaDesc)}</p>
+                </div>
+                <div class="cta-meta">
+                  ${d.ctaMeta.map(m => `<div><span>${esc(m[0])}</span><strong>${esc(m[1])}</strong></div>`).join('')}
+                </div>
+              </div>
+            </section>
+
+            <footer>
+              <span>${esc(d.footerL)}</span>
+              <span>${esc(d.footerR)}</span>
+            </footer>
+          </div>
+        `;
+      }
+
+      document.querySelectorAll('[data-lang]').forEach(btn => {
+        btn.addEventListener('click', () => { lang = btn.dataset.lang; render(); });
+      });
+
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lightboxImg');
+      document.addEventListener('click', e => {
+        const z = e.target.closest('[data-zoom]');
+        if (z) { lbImg.src = z.dataset.zoom; lb.hidden = false; }
+      });
+      lb.addEventListener('click', () => { lb.hidden = true; });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.hidden = true; });
+
+      render();
+    })();
+  </script>
+</body>
+</html>
